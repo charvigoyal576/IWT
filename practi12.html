@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Profile</title>
+<style>
+ body { font-family: Verdana, sans-serif; color: #2c3e50; background-color: #f4f6f8; }
+  h1 { color: #1a5276; text-align: center; }
+  .info { background-color: #ffffff; padding: 10px; margin: 10px 0; border-left: 5px solid #1a5276; }
+  #name { font-size: 24px; font-weight: bold; }
+  a[href^="https"] { color: green; }
+  input[type="text"] { border: 2px solid #1a5276; padding: 5px; }
+  div.info p { margin: 5px 0; }
+  ul > li { list-style-type: square; }
+  p { color: black; }               
+  .special { color: blue; }         
+  p#result { color: red; }
+</style>
+</head>
+<body>
+<h1>Student Profile</h1>
+<div class="info">
+  <p id="name">Charvi Goyal</p>
+  <p>Course: B.E. (CSE) &nbsp;|&nbsp; Semester: 1st</p>
+</div>
+<div class="info">
+  <h3>Skills</h3>
+  <ul>
+    <li>HTML5</li>
+    <li>CSS3</li>
+    <li>Bootstrap</li>
+  </ul></div><div class="info">
+  <p>Visit: <a href="https://www.chitkara.edu.in">Chitkara University</a></p>
+  <p>Enter your hobby: <input type="text" placeholder="Hobby"></p>
+  <p class="special" id="result">Specificity: this text is red because the ID selector wins.</p>
+</div>
+</body>
+</html>
