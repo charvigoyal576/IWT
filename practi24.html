@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tech Club - events, projects and registration for students.">
+<title>Tech Club | College Website</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="practi24.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-md navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#home">Tech Club</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
+        <li class="nav-item"><a class="nav-link" href="#register">Register</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<header id="home" class="hero text-white text-center">
+  <div class="container">
+    <h1 class="display-4 fw-bold">Welcome to the Tech Club</h1>
+    <p class="lead">Learn. Build. Share.</p>
+    <a href="#register" class="btn btn-warning btn-lg">Join Now</a>
+  </div>
+</header>
+<main>
+  <section id="about" class="container my-5">
+    <h2 class="text-center mb-4">About Us</h2>
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <p>The Tech Club is a student community that organises workshops, hackathons and project showcases on web development, programming and emerging technologies.</p>
+      </div>
+      <div class="col-md-6 text-center">
+        <img src="club.webp" class="img-fluid rounded shadow" alt="Students working in the computer lab" loading="lazy" width="400" height="250">
+      </div>
+    </div>
+  </section>
+  <section id="events" class="bg-light py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Upcoming Events</h2>
+      <div class="row g-4">
+        <div class="col-12 col-md-4"><div class="card h-100 event-card"><div class="card-body"><h5 class="card-title">Web Workshop</h5><p class="card-text">Build a responsive website using HTML, CSS and Bootstrap.</p></div></div></div>
+        <div class="col-12 col-md-4"><div class="card h-100 event-card"><div class="card-body"><h5 class="card-title">Hackathon</h5><p class="card-text">24-hour coding event with prizes for the best projects.</p></div></div></div>
+        <div class="col-12 col-md-4"><div class="card h-100 event-card"><div class="card-body"><h5 class="card-title">Tech Talk</h5><p class="card-text">Guest lecture on careers in the software industry.</p></div></div></div>
+      </div>
+    </div>
+  </section>
+  <section id="register" class="container my-5">
+    <h2 class="text-center mb-4">Registration</h2>
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-8 col-lg-6">
+        <form id="regForm" novalidate>
+          <div class="mb-3"><label for="name" class="form-label">Full Name</label><input type="text" class="form-control" id="name" required minlength="3"></div>
+          <div class="mb-3"><label for="email" class="form-label">Email</label><input type="email" class="form-control" id="email" required></div>
+          <div class="mb-3"><label for="branch" class="form-label">Branch</label>
+            <select class="form-select" id="branch" required><option value="">Select</option><option>CSE</option><option>ECE</option><option>ME</option></select></div>
+          <button type="submit" class="btn btn-primary w-100">Register</button>
+        </form>
+        <div id="msg" class="alert mt-3 d-none" role="alert"></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="bg-dark text-white text-center py-3"><p class="mb-0">&copy; 2026 Tech Club</p></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js" defer></script>
+</body>
+</html>

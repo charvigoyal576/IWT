@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pseudo-classes and Pseudo-elements</title>
+<style>
+  body { font-family: Arial, sans-serif; background-color: #f5f5f5; margin: 20px; }
+  h1 { text-align: center; color: #333; }
+  h1::before { content: "★ "; color: gold; }
+  h1::after  { content: " ★"; color: gold; }
+  /* Pseudo-classes on links */
+  a:link { color: blue; }
+  a:visited { color: purple; }
+  a:hover { color: red; text-decoration: underline; }
+  a:active { color: orange; }
+  /* Pseudo-class on buttons and inputs */
+  button { padding: 8px 20px; background-color: #3498db; color: white; border: none; cursor: pointer; }
+  button:hover { background-color: #1f618d; }
+  button:disabled { background-color: gray; cursor: not-allowed; }
+  input:focus { outline: none; border: 2px solid #27ae60; background-color: #eafaf1; }
+  input:required { border-left: 4px solid red; }
+  input:valid { border-color: green; }
+  /* Structural pseudo-classes */
+  ul li:first-child { font-weight: bold; }
+  ul li:last-child { color: crimson; }
+  ul li:nth-child(odd) { background-color: #e8f6f3; }
+  ul li:nth-child(even) { background-color: #fef9e7; }
+  ul li:not(:last-child) { border-bottom: 1px solid #ccc; }
+  /* Pseudo-elements */
+  p.intro::first-letter { font-size: 36px; color: #c0392b; font-weight: bold; }
+  p.intro::first-line { color: #1a5276; }
+  p.intro::selection { background-color: yellow; color: black; }
+  .required-label::after { content: " *"; color: red; }
+  a.external::after { content: " ↗"; font-size: 12px; }
+  .badge { position: relative; padding: 10px 25px; background-color: #ddd; display: inline-block; }
+  .badge::before { content: "NEW"; position: absolute; top: -10px; right: -10px; background-color: red; color: white; font-size: 11px; padding: 2px 6px; border-radius: 10px; }
+  blockquote::before { content: open-quote; font-size: 30px; color: #999; }
+  blockquote::after { content: close-quote; font-size: 30px; color: #999; }
+</style>
+</head>
+<body>
+<h1>CSS Pseudo Demo</h1>
+<p class="intro">Pseudo-classes select elements in a particular state, while pseudo-elements style a specific part of an element. Try selecting this text.</p>
+<p><a href="#">Internal link</a> | <a class="external" href="https://www.w3.org">W3C</a></p>
+<ul>
+  <li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>JavaScript</li>
+</ul>
+<form>
+  <label class="required-label">Name</label><br>
+  <input type="text" required><br><br>
+  <button type="button">Enabled</button> <button type="button" disabled>Disabled</button>
+</form>
+<br>
+<div class="badge">Course Offer</div>
+<blockquote>Learning never exhausts the mind.</blockquote>
+</body>
+</html>
+

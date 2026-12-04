@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Annual Tech Fest 2026</title>
+<meta name="description" content="Annual Tech Fest 2026 - events, gallery and videos.">
+<link rel="preload" href="css/style.min.css" as="style">
+<link rel="stylesheet" href="css/style.min.css">
+<style>
+  img, video { max-width: 100%; height: auto; display: block; }
+  .gallery { display: flex; flex-wrap: wrap; gap: 10px; }
+  .gallery picture { flex: 1 1 250px; }
+</style>
+</head>
+<body>
+<header><h1>Annual Tech Fest 2026</h1></header>
+<main>
+  <section class="gallery">
+    <!-- Responsive, compressed images with WebP and JPG fallback; lazy loaded -->
+    <picture>
+      <source srcset="img/event1-small.webp 400w, img/event1-large.webp 800w" type="image/webp">
+      <img src="img/event1-small.jpg" alt="Students at the hackathon" width="400" height="260" loading="lazy">
+    </picture>
+    <picture>
+      <source srcset="img/event2-small.webp 400w, img/event2-large.webp 800w" type="image/webp">
+      <img src="img/event2-small.jpg" alt="Robotics competition" width="400" height="260" loading="lazy">
+    </picture>
+  </section>
+  <section>
+    <h2>Event Highlights</h2>
+    <video controls preload="none" poster="img/video-poster.webp" width="640">
+      <source src="media/highlights.webm" type="video/webm">
+      <source src="media/highlights.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </section>
+</main>
+<footer><p>&copy; 2026 College Events Cell</p></footer>
+<script src="js/main.min.js" defer></script>
+</body>
+</html>
+
