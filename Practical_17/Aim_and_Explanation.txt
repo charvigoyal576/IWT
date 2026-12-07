@@ -1,0 +1,10 @@
+EXPERIMENT NO. 17
+
+AIM:
+Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+EXPLANATION:
+This website applies CSS transforms (translate, scale, rotate), transitions (smooth change of properties on hover/focus) and @keyframes animations to images, buttons, cards and other interface elements, to add motion and interactivity.
+
+FILES IN THIS FOLDER:
+- Practical_17.html

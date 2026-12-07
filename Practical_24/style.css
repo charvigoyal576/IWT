@@ -1,0 +1,6 @@
+html { scroll-behavior: smooth; }
+.hero { background: linear-gradient(135deg, #1a5276, #2e86c1); padding: 100px 0; }
+.event-card { transition: transform 0.3s, box-shadow 0.3s; }
+.event-card:hover { transform: translateY(-8px); box-shadow: 0 8px 20px rgba(0,0,0,0.2); }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid #f39c12; }
+@media (max-width: 576px) { .hero { padding: 60px 0; } .hero h1 { font-size: 2rem; } }

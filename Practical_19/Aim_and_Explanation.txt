@@ -1,0 +1,10 @@
+EXPERIMENT NO. 19
+
+AIM:
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+EXPLANATION:
+This student portal interface is built with Bootstrap components: a responsive Navbar (collapsing menu on small screens), forms with form controls, buttons, cards and the grid system for layout. Bootstrap CSS/JS are loaded from a CDN.
+
+FILES IN THIS FOLDER:
+- Practical_19.html

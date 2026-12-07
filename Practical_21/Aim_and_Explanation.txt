@@ -1,0 +1,28 @@
+EXPERIMENT NO. 21
+
+AIM:
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+EXPLANATION:
+This experiment tests a responsive event webpage in different browsers and screen sizes, finds compatibility problems, and optimises images, CSS and media for faster loading. The optimised page is in Practical_21.html.
+
+Part A: Testing procedure
+1. Open the event page in Google Chrome, Mozilla Firefox, Microsoft Edge and Safari (if available).
+2. In Chrome DevTools press Ctrl+Shift+M (Device Toolbar) and test at 360px (mobile), 768px (tablet) and 1366px (desktop).
+3. Check layout, text wrapping, image scaling, video playback and menu behaviour in every browser and screen size.
+4. Run Lighthouse (DevTools, Lighthouse tab) and note the Performance score; also check the Network tab for total page size and load time.
+Part B: Compatibility issues found and fixes
+Issue 1: Images overflow on small screens. Fix: img { max-width: 100%; height: auto; }
+Issue 2: Video does not fit on mobile. Fix: video { width: 100%; height: auto; }
+Issue 3: CSS property not supported in older browsers. Fix: add vendor prefixes or fallback values (for example -webkit-).
+Issue 4: Large images (3 MB each) slow down loading. Fix: compress images, resize them, and use WebP format.
+Issue 5: Multiple CSS files cause extra requests. Fix: combine and minify the CSS files.
+Part C: Optimized code
+Part D: Result of optimization
+Image size: 3 MB reduced to about 150 KB per image after compression and WebP conversion.
+CSS: 3 files combined into 1 minified file, so fewer HTTP requests.
+Media: video loads only when required (preload="none") and images use loading="lazy".
+Page load time and Lighthouse Performance score improved after optimization (values to be noted from the Lighthouse report screenshot).
+
+FILES IN THIS FOLDER:
+- Practical_21.html

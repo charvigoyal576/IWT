@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily News Portal</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, sans-serif; font-size: 1rem; background-color: #f2f2f2; }
+  header { background-color: #1c2833; color: white; text-align: center; padding: 4vh 2vw; }
+  header h1 { font-size: 6vw; }
+  nav { background-color: #2e4053; display: flex; flex-direction: column; }
+  nav a { color: white; text-decoration: none; padding: 0.8em; border-bottom: 1px solid #566573; text-align: center; }
+  .wrapper { display: flex; flex-direction: column; padding: 2%; gap: 2%; }
+  main { width: 100%; }
+  aside { width: 100%; background-color: #d6eaf8; padding: 1em; margin-top: 1em; }
+  article { background-color: white; padding: 1em; margin-bottom: 1em; border-radius: 6px; }
+  article h2 { font-size: 1.3rem; color: #1a5276; margin-bottom: 0.5em; }
+  footer { background-color: #1c2833; color: white; text-align: center; padding: 2vh; }
+  /* Tablet: 768px and above */
+  @media (min-width: 768px) {
+    header h1 { font-size: 4vw; }
+    nav { flex-direction: row; justify-content: space-around; }
+    nav a { border-bottom: none; }
+    .wrapper { flex-direction: row; }
+    main { width: 65%; }
+    aside { width: 33%; margin-top: 0; }
+  }
+  /* Desktop: 1024px and above */
+  @media (min-width: 1024px) {
+    header h1 { font-size: 3vw; }
+    .wrapper { padding: 2% 10%; }
+    main { width: 70%; }
+    aside { width: 28%; }
+    article h2 { font-size: 1.6rem; }
+  }
+</style>
+</head>
+<body>
+<header><h1>Daily News Portal</h1><p>Your window to the world</p></header>
+<nav><a href="#">Home</a><a href="#">India</a><a href="#">World</a><a href="#">Sports</a><a href="#">Technology</a></nav>
+<div class="wrapper">
+  <main>
+    <article><h2>New Technology Lab Inaugurated</h2><p>The university opened a new technology lab for students with modern computers and high-speed internet.</p></article>
+    <article><h2>Inter-College Sports Meet Begins</h2><p>More than 20 colleges are taking part in the three-day sports meet starting this week.</p></article>
+    <article><h2>Web Development Workshop Announced</h2><p>A hands-on workshop on HTML, CSS and Bootstrap will be held for first-year students.</p></article>
+  </main>
+  <aside><h3>Trending</h3><p>1. Exam schedule released</p><p>2. Placement drive next week</p><p>3. Library timings changed</p></aside>
+</div>
+<footer>&copy; 2026 Daily News Portal</footer>
+</body>
+</html>

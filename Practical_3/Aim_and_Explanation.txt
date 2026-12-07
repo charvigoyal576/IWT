@@ -1,0 +1,10 @@
+EXPERIMENT NO. 3
+
+AIM:
+Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+EXPLANATION:
+This page is a department/academic portal for Chitkara University. It has a title block with a top navigation line of links (About, B.Tech CSE, MBA, MBBS, B.Pharm, B.Com, B.A.), an introductory section, and one block per programme (CSE, MBA, MBBS, B.Pharm) with two specialisation boxes each, followed by a footer with the copyright line. It demonstrates how a department page is organised into header, navigation, content sections and footer.
+
+FILES IN THIS FOLDER:
+- Practical_3.html

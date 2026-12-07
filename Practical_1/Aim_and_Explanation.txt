@@ -1,0 +1,50 @@
+EXPERIMENT NO. 1
+
+AIM:
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+
+EXPLANATION:
+Client–Server Architecture is a design in which tasks are divided between two types of computers:
+Client — the computer or program that requests a service. Examples: a web browser (Chrome, Firefox), a mobile app.
+Server — the computer or program that provides the service and sends back the result. Examples: a web server (Apache, Nginx), a database server.
+The client sends a request; the server processes it and returns a response.
+Q. -   How Does it work?
+Ans. -   You type a URL (e.g. www.example.com) in the browser and press Enter.
+       The browser acts as the client and sends an HTTP request to the server.
+       The server receives the request, finds the requested file or runs the required                                              logic.
+        The server sends back an HTTP response (the web page, image, or data).
+        The browser renders the response so you can see it on screen.
+What is HTTP?
+HTTP (Hyper Text Transfer Protocol) is a communication protocol used to transfer web pages and other resources between a web browser (client) and a web server.
+It is the foundation of communication on the World Wide Web (WWW).
+HTTP works on a request-response model.
+It is stateless, meaning every request is independent.
+          http://www.example.com
+Every exchange has two parts:
+HTTP Request — sent by the client.
+HTTP Response — sent by the server.
+It has three parts:
+Request line — the method, the resource path, and the HTTP version.
+Headers — key–value pairs giving extra details (browser type, accepted formats, cookies).
+Body — data sent to the server (used mainly with POST/PUT
+Request–Response:
+What is HTTPS?
+HTTPS (Hyper Text Transfer Protocol Secure) is the secure version of HTTP.
+It encrypts the data exchanged between the browser and the web server using SSL/TLS.
+It protects users from hackers, data theft, and tampering.
+Used for online banking, shopping, email, login pages, etc.
+https://www.example.com
+Browser Developer Tools (DevTools)?
+Browser Developer Tools (DevTools) are built-in utilities that help developers inspect, debug, and optimize websites.
+Features
+ Inspect HTML elements
+ Modify CSS styles in real time
+ Debug JavaScript
+ Monitor network requests
+ Analyze website performance
+ Test responsive web design
+
+Note: This experiment has no program code. Practical_1.html contains the same theory as a simple web page.
+
+FILES IN THIS FOLDER:
+- Practical_1.html

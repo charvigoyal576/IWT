@@ -1,0 +1,43 @@
+EXPERIMENT NO. 22
+
+AIM:
+Deploy a tested and optimized static website on GitHub Pages. Create and configure the repository, upload the required website files.
+
+EXPLANATION:
+This experiment deploys a tested static website on GitHub Pages: prepare the files, create a repository, upload the files (browser or Git commands), configure Pages, open the live site and verify it. The website code deployed is in Practical_22.html.
+
+Step 1: Prepare the website files
+Keep all files in one folder, with the home page named Practical_22.html:
+my-website/
+  Practical_22.html
+  css/style.css
+  img/ (images)
+Step 2: Create a GitHub repository
+1. Sign in at github.com and click New repository.
+2. Repository name: username.github.io (or any name, e.g. college-website).
+3. Select Public, and click Create repository.
+Step 3: Upload the files (method 1: browser)
+1. In the repository click Add file, then Upload files.
+2. Drag and drop Practical_22.html and the css and img folders.
+3. Write a commit message such as "Add website files" and click Commit changes.
+Step 3: Upload the files (method 2: Git commands)
+git init
+git add .
+git commit -m "Add website files"
+git branch -M main
+git remote add origin https://github.com/username/college-website.git
+git push -u origin main
+Step 4: Configure GitHub Pages
+1. Open the repository and click Settings, then Pages.
+2. Under Build and deployment, choose Source: Deploy from a branch.
+3. Select Branch: main and Folder: / (root), then click Save.
+4. Wait one to two minutes for the site to be built.
+Step 5: Access the live website
+https://username.github.io/college-website/
+Step 6: Verify the deployment
+1. Open the live URL and check that all pages, images and styles load correctly.
+2. Test the links and view the site on a mobile device.
+3. Any later change is published by committing the updated file to the main branch.
+
+FILES IN THIS FOLDER:
+- Practical_22.html

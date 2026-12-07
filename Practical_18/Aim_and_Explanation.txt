@@ -1,0 +1,10 @@
+EXPERIMENT NO. 18
+
+AIM:
+Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+EXPLANATION:
+This layout uses the Bootstrap grid system (container, row, col-*, with breakpoints sm/md/lg) and utility classes (spacing m-*/p-*, text, background, display and flex utilities) to build a responsive web page layout quickly. The Bootstrap CSS is loaded from a CDN.
+
+FILES IN THIS FOLDER:
+- Practical_18.html

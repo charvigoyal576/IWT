@@ -1,0 +1,10 @@
+EXPERIMENT NO. 12
+
+AIM:
+Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+EXPLANATION:
+This student profile page demonstrates CSS selectors: element selectors, class selectors (.), ID selectors (#), attribute selectors ([type=...]) and combined/descendant selectors. It also shows specificity (inline > ID > class > element) deciding which rule wins, and inheritance, where child elements take properties such as colour and font from their parents.
+
+FILES IN THIS FOLDER:
+- Practical_12.html

@@ -1,0 +1,10 @@
+EXPERIMENT NO. 10
+
+AIM:
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users
+
+EXPLANATION:
+This is the accessible version of the college/student page. It uses semantic elements (header, nav, main, footer), a navigation with aria-label, meaningful <label> tags linked to form controls through for/id, required and length-limited form fields, a labelled dropdown, alt text for images, and a viewport and description meta tag, so that screen-reader and keyboard users can use the page easily.
+
+FILES IN THIS FOLDER:
+- Practical_10.html

@@ -1,0 +1,28 @@
+EXPERIMENT NO. 24
+
+AIM:
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+EXPLANATION:
+This mini project is a complete responsive website (Chitkara Tech Club) built with HTML5, CSS3 and Bootstrap, with a small JavaScript file for form validation feedback, then tested, optimised and deployed on GitHub Pages. Files: Practical_24.html, style.css, script.js.
+
+Testing and Optimization
+1. Tested in Chrome, Firefox and Edge at 360px, 768px and 1366px widths using DevTools.
+2. Validated HTML and CSS using the W3C validators; fixed all errors and warnings.
+3. Checked accessibility with Lighthouse (alt text, labels, contrast, keyboard navigation).
+4. Optimized: compressed the image to WebP, added loading="lazy", used the "defer" attribute for scripts, and minified the CSS.
+Deployment on GitHub Pages
+git init
+git add .
+git commit -m "Tech Club mini project"
+git branch -M main
+git remote add origin https://github.com/username/tech-club.git
+git push -u origin main
+Then open Settings, then Pages, choose Branch: main and Folder: / (root), and click Save.
+Live URL:
+https://username.github.io/tech-club/
+
+FILES IN THIS FOLDER:
+- Practical_24.html
+- style.css
+- script.js

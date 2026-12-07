@@ -1,0 +1,33 @@
+EXPERIMENT NO. 20
+
+AIM:
+A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+EXPLANATION:
+This experiment is about debugging a faulty college web page. Part A is the faulty code (Practical_20_faulty.html), Part B lists the errors found using Browser Developer Tools and the W3C validator, Part C is the corrected code (Practical_20_corrected.html), and Part D lists the steps followed.
+
+Part A: Faulty code (before debugging)
+Part B: Errors identified using Developer Tools and W3C Validator
+1. The <html> tag has no lang attribute, and <meta charset> and the viewport meta tag are missing.
+2. The external file styles.css is not found (404 error seen in the Network tab); the correct file name is style.css.
+3. CSS property background-colour is invalid; the correct property is background-color (shown struck-through in the Styles pane).
+4. text-align: centre is invalid; the correct value is center.
+5. Missing colon in "padding 10px" and missing semicolons after "Arial" and "#1a5276".
+6. The <div class="header"> is never closed, which breaks the layout of the elements below it.
+7. The heading <h2> is closed with </h3> (mismatched tags).
+8. The <p> tag is not closed and the <img> tag has no alt attribute.
+9. Link "abou.html" is a spelling mistake (should be about.html) and "courses.htm" has the wrong extension (should be courses.html).
+10. The link "#contactus" does not match the element id "contact", so the link does not scroll to the section.
+11. The float: left on .content with width 50% causes misalignment; it is replaced by margin: 0 auto without float.
+Part C: Corrected code
+Part D: Steps followed
+1. Open the page in Chrome and press F12 to open Developer Tools.
+2. Use the Elements tab and the Inspect tool to check alignment, box model and the applied CSS rules.
+3. Use the Console and Network tabs to find missing files (404 errors) and broken links.
+4. Correct the errors in the code editor and refresh the page.
+5. Validate the HTML at validator.w3.org and the CSS at jigsaw.w3.org/css-validator.
+6. Result: the corrected code shows "Document checks completed. No errors or warnings to show."
+
+FILES IN THIS FOLDER:
+- Practical_20_faulty.html
+- Practical_20_corrected.html

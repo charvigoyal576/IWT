@@ -1,0 +1,13 @@
+EXPERIMENT NO. 11
+
+AIM:
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+EXPLANATION:
+This experiment shows the three ways of applying CSS. Inline CSS is written in the style attribute of an element; internal CSS is placed in a <style> block in the <head>; external CSS is kept in a separate file (style.css) and linked using <link rel="stylesheet">. The CSS demonstrates element, class selectors, colours (hex, hsl, named), units (px, rem, %, vw), typography (font-family, font-size, line-height, letter-spacing) and text styling (text-transform, text-align, font-style).
+
+Files: Practical_11.html (HTML page) and style.css (external stylesheet).
+
+FILES IN THIS FOLDER:
+- Practical_11.html
+- style.css

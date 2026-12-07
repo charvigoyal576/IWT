@@ -1,0 +1,10 @@
+EXPERIMENT NO. 4
+
+AIM:
+Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links
+
+EXPLANATION:
+This course-information page uses unordered lists (<ul>), ordered lists (<ol>, with type="a"), and nested lists to show departments and their specialisations (Engineering, Management, Humanities, Medical). A summary table lists programme, duration and internships. Navigation links with internal anchors (#engineering, #management, #medical, #summary) jump to sections of the same page, and external/mailto links are used for contact.
+
+FILES IN THIS FOLDER:
+- Practical_4.html

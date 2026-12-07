@@ -1,0 +1,10 @@
+EXPERIMENT NO. 14
+
+AIM:
+Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+EXPLANATION:
+This responsive food menu / product catalogue uses CSS Flexbox. display:flex creates the container; flex-direction sets the direction, gap sets spacing, flex-wrap lets items wrap onto new lines, box-sizing handles sizing, and a media query changes the layout on small screens. The page uses header, nav, section and footer elements.
+
+FILES IN THIS FOLDER:
+- Practical_14.html

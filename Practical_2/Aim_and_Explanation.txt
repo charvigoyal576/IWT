@@ -1,0 +1,10 @@
+EXPERIMENT NO. 2
+
+AIM:
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+EXPLANATION:
+This page is a personal profile built with the basic HTML5 document structure (<!DOCTYPE html>, <html>, <head>, <body>). It uses headings (<h1>, <h3>), paragraphs, an ordered list of hobbies, and fieldsets with legends to group content. Text-formatting tags are shown in a checklist table: bold, underline, italics, subscript, superscript, highlight (<mark>), big and small. A hyperlink (<a href>) points to the university website, and a table is used to lay the page out in header, two columns and footer.
+
+FILES IN THIS FOLDER:
+- Practical_2.html

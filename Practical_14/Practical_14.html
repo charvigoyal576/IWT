@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Menu</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, sans-serif; background-color: #fff8f0; }
+  header { background-color: #d35400; color: white; padding: 20px; text-align: center; }
+  nav { display: flex; justify-content: center; gap: 25px; background-color: #a04000; padding: 10px; }
+  nav a { color: white; text-decoration: none; }
+  .menu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: stretch;
+    gap: 20px;
+    padding: 20px;
+  }
+  .item {
+    flex: 1 1 250px;
+    max-width: 300px;
+    background-color: white;
+    border: 1px solid #e0c9b5;
+    border-radius: 10px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .item h3 { color: #d35400; margin-bottom: 8px; }
+  .item p { color: #555; margin-bottom: 10px; }
+  .price { font-weight: bold; color: #1e8449; }
+  footer { text-align: center; padding: 15px; background-color: #a04000; color: white; }
+  @media (max-width: 600px) { .menu { flex-direction: column; align-items: center; } }
+</style>
+</head>
+<body>
+<header><h1>Campus Cafe Menu</h1></header>
+<nav><a href="#">Starters</a><a href="#">Main Course</a><a href="#">Desserts</a><a href="#">Drinks</a></nav>
+<section class="menu">
+  <div class="item"><h3>Veg Burger</h3><p>Crispy patty with fresh lettuce and sauce.</p><span class="price">Rs. 80</span></div>
+  <div class="item"><h3>Paneer Wrap</h3><p>Grilled paneer with mint chutney in a wrap.</p><span class="price">Rs. 100</span></div>
+  <div class="item"><h3>Pasta</h3><p>White sauce pasta with vegetables and herbs.</p><span class="price">Rs. 120</span></div>
+  <div class="item"><h3>French Fries</h3><p>Golden fries served with ketchup.</p><span class="price">Rs. 60</span></div>
+  <div class="item"><h3>Brownie</h3><p>Warm chocolate brownie with ice cream.</p><span class="price">Rs. 90</span></div>
+  <div class="item"><h3>Cold Coffee</h3><p>Chilled coffee blended with ice cream.</p><span class="price">Rs. 70</span></div>
+</section>
+<footer>&copy; 2026 Campus Cafe</footer>
+</body>
+</html>

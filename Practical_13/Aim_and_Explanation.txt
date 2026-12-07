@@ -1,0 +1,10 @@
+EXPERIMENT NO. 13
+
+AIM:
+Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+EXPLANATION:
+This is a product/service card layout built with the CSS box model: margin (space outside), padding (space inside), border, background, width and height. The box-sizing: border-box property is used so that padding and border are included in the element's width and height, which makes sizing predictable.
+
+FILES IN THIS FOLDER:
+- Practical_13.html

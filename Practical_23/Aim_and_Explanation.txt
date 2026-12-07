@@ -1,0 +1,48 @@
+EXPERIMENT NO. 23
+
+AIM:
+Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+EXPLANATION:
+This experiment is the maintenance of a deployed website: updating content, fixing broken links, validating HTML and CSS, checking accessibility and verifying responsive behaviour. The website code being maintained is in Practical_23.html.
+
+Task 1: Update webpage content
+Old content in Practical_23.html:
+<p>Admissions open for 2025.</p>
+Updated content:
+<p>Admissions open for 2026. Last date to apply: 30 June 2026.</p>
+Task 2: Check and correct broken links
+1. Click every link on the deployed site and check the Network tab for 404 errors.
+2. Use an online checker such as W3C Link Checker or a browser extension (Check My Links).
+Broken link found:
+<a href="courses.htm">Courses</a>
+Corrected link:
+<a href="courses.html">Courses</a>
+Task 3: Validate HTML and CSS
+1. Paste the live URL into validator.w3.org (HTML) and jigsaw.w3.org/css-validator (CSS).
+2. Errors found and fixed: missing alt attribute on an image, an unclosed <div>, and the invalid property "text-align: centre".
+<img src="campus.jpg" alt="College campus building">
+text-align: center;
+3. Re-validate until the report shows no errors.
+Task 4: Verify accessibility
+1. Run the Lighthouse Accessibility audit and the WAVE extension.
+2. Check: alt text on all images, labels on form fields, sufficient colour contrast, heading order (h1, h2, h3) and keyboard navigation using the Tab key.
+Fix for a low-contrast text colour:
+.menu a { color: #ffffff; background-color: #1a5276; }
+Task 5: Verify responsive behaviour
+1. Open DevTools and use the Device Toolbar (Ctrl+Shift+M).
+2. Test at 360px, 768px and 1366px widths and in portrait and landscape modes.
+3. Make sure that the viewport meta tag is present and that no horizontal scroll bar appears:
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+img { max-width: 100%; height: auto; }
+Task 6: Publish the changes
+git add .
+git commit -m "Website maintenance: content update, link fixes, validation and accessibility"
+git push origin main
+The updated site goes live on GitHub Pages within a minute or two.
+Maintenance Checklist
+[ done ] Content updated      [ done ] Broken links fixed      [ done ] HTML and CSS validated
+[ done ] Accessibility checked      [ done ] Responsive behaviour tested      [ done ] Changes deployed
+
+FILES IN THIS FOLDER:
+- Practical_23.html

@@ -1,0 +1,10 @@
+EXPERIMENT NO. 7
+
+AIM:
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes
+
+EXPLANATION:
+This is the registration form enhanced with HTML5 validation. Attributes such as required, pattern (regex for phone/ID), min and max (age/marks), minlength and maxlength (name/password), and input types like email, tel, number and date make the browser validate the data before the form is submitted, without any JavaScript.
+
+FILES IN THIS FOLDER:
+- Practical_7.html

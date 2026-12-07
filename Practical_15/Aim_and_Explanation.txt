@@ -1,0 +1,10 @@
+EXPERIMENT NO. 15
+
+AIM:
+A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+EXPLANATION:
+This news portal page is responsive across mobile, tablet and desktop. It uses the viewport meta tag, relative and viewport units, flexbox layout (header, main with articles, aside, footer), and @media query breakpoints that change flex-direction so the layout is stacked on phones and side by side on larger screens.
+
+FILES IN THIS FOLDER:
+- Practical_15.html

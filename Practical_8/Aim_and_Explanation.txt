@@ -1,0 +1,10 @@
+EXPERIMENT NO. 8
+
+AIM:
+Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices
+
+EXPLANATION:
+This course webpage demonstrates basic SEO practices: <meta charset>, a meta description and keywords, the viewport meta tag, a descriptive <title>, semantic elements (header, nav, main, section, aside, footer) and a proper heading hierarchy (one <h1>, then <h2>/<h3>) so that search engines and users can understand the page.
+
+FILES IN THIS FOLDER:
+- Practical_8.html

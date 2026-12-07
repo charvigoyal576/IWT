@@ -1,0 +1,10 @@
+EXPERIMENT NO. 5
+
+AIM:
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+EXPLANATION:
+This event page for the 'Speak Up' campus open mic shows multimedia in HTML5. <img> (with alt text and width) displays the event photo, <audio controls> with <source> plays a music track, and <video controls> with <source> plays the stage video. The rest of the page uses a two-column table, anchor navigation, event timings, highlights and performer rules in ordered/unordered lists.
+
+FILES IN THIS FOLDER:
+- Practical_5.html

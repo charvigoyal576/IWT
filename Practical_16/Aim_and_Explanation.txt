@@ -1,0 +1,10 @@
+EXPERIMENT NO. 16
+
+AIM:
+Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+EXPLANATION:
+This page uses pseudo-classes (:hover, :focus, :first-child, :nth-child) to style elements by state or position, and pseudo-elements (::before and ::after) to insert decorative or functional content (for example the marker on required form labels) through CSS only, without changing the HTML.
+
+FILES IN THIS FOLDER:
+- Practical_16.html

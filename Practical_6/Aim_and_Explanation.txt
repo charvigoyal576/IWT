@@ -1,0 +1,10 @@
+EXPERIMENT NO. 6
+
+AIM:
+A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+EXPLANATION:
+This is the student registration form. It uses a <form> with text fields, a password field, radio buttons (e.g. gender), checkboxes (e.g. interests), a dropdown list (<select>/<option>), a text area for address/comments, and Submit/Reset buttons. A side panel gives registration guidelines, and labels describe each field.
+
+FILES IN THIS FOLDER:
+- Practical_6.html
